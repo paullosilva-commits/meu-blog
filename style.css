@@ -5,11 +5,16 @@
 --azulclaro: #0077b6ff;
 --ciano: #00b4d8ff;
 --azulmaisclaro: #90e0efff;
---titulo: "Black Ops One", system-ui;
---texto:"Barlow", sans-serif;
+--texto: "Black Ops One", system-ui;
+--titulo:"Barlow", sans-serif;
 }
 
 body{
     background-color: var(--azulclaro);
-    font-family: var(--titulo);
+    font-family: var(--texo);
 }
+header{
+    background-color: var(--rosa);
+       }
+
+    
